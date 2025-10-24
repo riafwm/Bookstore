@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Success</title>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<h1>My Book Store</h1>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="#">About Us</a></li>
+<li><a href="#">Contact Us</a></li>
+</ul>
+</nav>
+</header>
+
+
+  <h2>Payment Successful</h2>
+  <p id="message"></p>
+  <script> //this section will show user which card was charged, showing last 4 digits
+    const lastFour = sessionStorage.getItem('lastFourDigits'); //geting data value from the session storage saved in a.js
+
+    //checks if the data value exists in a.js
+    if (lastFour) {
+      //if yes, show thank you message with last 4 digits of card
+    document.getElementById('message').innerText =
+      `Thank you for your payment. Your card ending in **** **** **** ${lastFour} has been charged.`; }
+  </script>
+</body>
+</html>
